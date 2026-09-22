@@ -1,0 +1,107 @@
+Version = "1.0.0.0"
+Type = 1
+Id = "07fcebd0-c94b-4e60-87e6-0fd70a2a99fc"
+Name = "Wardogs"
+Category = "Шутеры"
+ProcessName = "WardogsClient-Win64-Shipping\\.exe"
+DescriptionShort = ""
+DescriptionLong = "A tactical combined-arms FPS profile for Wardogs, with restrained surround, moderate detail enhancement, light bass, and clear team communication. Smart Volume is disabled to preserve the contrast between nearby combat and distant battlefield sounds."
+ImageSmall = "ImageSmallProfileAE9Personal"
+ImageLarge = "ImageLargeProfileAE9Personal"
+Product = "AE9"
+CreatorName = "The Sound Blaster Team"
+CreatorProfession = ""
+Order = 100
+SpeakerMethod = 0
+
+[[Settings]]
+Type = 0
+
+[Settings.Surround]
+Enable = true
+Level = 0.28
+Mode = 0
+
+[Settings.Crystalizer]
+Enable = true
+Level = 0.25
+
+[Settings.Bass]
+Enable = true
+Level = 0.18
+XOver = 80
+SubWooferGain = false
+
+[Settings.SVM]
+Enable = false
+Level = 0.2
+Mode = 0
+PlusMode = 0
+
+[Settings.DialogPlus]
+Enable = true
+Level = 0.18
+Mode = 0
+
+[Settings.Scout]
+Enable = false
+SurroundEnable = false
+CrystalizerEnable = false
+XBassEnable = false
+SVMEnable = false
+DialogPlusEnable = false
+GraphicsEQEnable = false
+
+[Settings.SBXMaster]
+Enable = true
+SurroundEnable = true
+CrystalizerEnable = true
+XBassEnable = true
+SVMEnable = false
+DialogPlusEnable = true
+
+[[Settings]]
+Type = 1
+
+[Settings.Surround]
+Enable = true
+Level = 0.45
+Mode = 0
+
+[Settings.Crystalizer]
+Enable = true
+Level = 0.22
+
+[Settings.Bass]
+Enable = true
+Level = 0.22
+XOver = 80
+SubWooferGain = false
+
+[Settings.SVM]
+Enable = false
+Level = 0.2
+Mode = 0
+PlusMode = 0
+
+[Settings.DialogPlus]
+Enable = true
+Level = 0.18
+Mode = 0
+
+[Settings.Scout]
+Enable = false
+SurroundEnable = false
+CrystalizerEnable = false
+XBassEnable = false
+SVMEnable = false
+DialogPlusEnable = false
+GraphicsEQEnable = false
+
+[Settings.SBXMaster]
+Enable = true
+SurroundEnable = true
+CrystalizerEnable = true
+XBassEnable = true
+SVMEnable = false
+DialogPlusEnable = true
