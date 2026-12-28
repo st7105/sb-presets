@@ -1,0 +1,108 @@
+Version = "1.0.0.0"
+Type = 1
+Id = "bf323303-90e5-4a62-9eb8-e89e5e45a0d7"
+Name = "GTA VI"
+Category = "RPG и приключения"
+# GTA6.exe and GTAVI.exe are provisional Windows executable names.
+ProcessName = "^(?:GTA(?:6|VI)|tequila(?:-launcher)?)\\.exe$"
+DescriptionShort = ""
+DescriptionLong = "An open-world profile for Grand Theft Auto VI. Dialog Plus brings voices forward over traffic and car radio, while mild bass enhancement adds weight to engines and gunfire."
+ImageSmall = "ImageSmallProfileAE9Personal"
+ImageLarge = "ImageLargeProfileAE9Personal"
+Product = "AE9"
+CreatorName = "The Sound Blaster Team"
+CreatorProfession = ""
+Order = 100
+SpeakerMethod = 0
+
+[[Settings]]
+Type = 0
+
+[Settings.Surround]
+Enable = true
+Level = 0.5
+Mode = 0
+
+[Settings.Crystalizer]
+Enable = true
+Level = 0.22
+
+[Settings.Bass]
+Enable = true
+Level = 0.22
+XOver = 80
+SubWooferGain = false
+
+[Settings.SVM]
+Enable = true
+Level = 0.2
+Mode = 0
+PlusMode = 0
+
+[Settings.DialogPlus]
+Enable = true
+Level = 0.3
+Mode = 0
+
+[Settings.Scout]
+Enable = false
+SurroundEnable = false
+CrystalizerEnable = false
+XBassEnable = false
+SVMEnable = false
+DialogPlusEnable = false
+GraphicsEQEnable = false
+
+[Settings.SBXMaster]
+Enable = true
+SurroundEnable = true
+CrystalizerEnable = true
+XBassEnable = true
+SVMEnable = true
+DialogPlusEnable = true
+
+[[Settings]]
+Type = 1
+
+[Settings.Surround]
+Enable = true
+Level = 0.62
+Mode = 0
+
+[Settings.Crystalizer]
+Enable = true
+Level = 0.25
+
+[Settings.Bass]
+Enable = true
+Level = 0.25
+XOver = 80
+SubWooferGain = false
+
+[Settings.SVM]
+Enable = true
+Level = 0.25
+Mode = 0
+PlusMode = 0
+
+[Settings.DialogPlus]
+Enable = true
+Level = 0.35
+Mode = 0
+
+[Settings.Scout]
+Enable = false
+SurroundEnable = false
+CrystalizerEnable = false
+XBassEnable = false
+SVMEnable = false
+DialogPlusEnable = false
+GraphicsEQEnable = false
+
+[Settings.SBXMaster]
+Enable = true
+SurroundEnable = true
+CrystalizerEnable = true
+XBassEnable = true
+SVMEnable = true
+DialogPlusEnable = true
