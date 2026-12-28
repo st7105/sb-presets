@@ -1,0 +1,107 @@
+Version = "1.0.0.0"
+Type = 1
+Id = "a72ec96a-2cf7-4779-b69f-bad5df5b0b65"
+Name = "GTA IV"
+Category = "RPG и приключения"
+ProcessName = "^(?:GTAIV|PlayGTAIV|LaunchGTAIV|EFLC|LaunchEFLC)\\.exe$"
+DescriptionShort = ""
+DescriptionLong = "A Grand Theft Auto IV profile for Liberty City. Dialog Plus brings out phone calls and conversations over traffic and radio music. Light bass enhancement adds depth to engines and gunfire."
+ImageSmall = "ImageSmallProfileAE9Personal"
+ImageLarge = "ImageLargeProfileAE9Personal"
+Product = "AE9"
+CreatorName = "The Sound Blaster Team"
+CreatorProfession = ""
+Order = 100
+SpeakerMethod = 0
+
+[[Settings]]
+Type = 0
+
+[Settings.Surround]
+Enable = true
+Level = 0.45
+Mode = 0
+
+[Settings.Crystalizer]
+Enable = true
+Level = 0.2
+
+[Settings.Bass]
+Enable = true
+Level = 0.18
+XOver = 80
+SubWooferGain = false
+
+[Settings.SVM]
+Enable = true
+Level = 0.22
+Mode = 0
+PlusMode = 0
+
+[Settings.DialogPlus]
+Enable = true
+Level = 0.32
+Mode = 0
+
+[Settings.Scout]
+Enable = false
+SurroundEnable = false
+CrystalizerEnable = false
+XBassEnable = false
+SVMEnable = false
+DialogPlusEnable = false
+GraphicsEQEnable = false
+
+[Settings.SBXMaster]
+Enable = true
+SurroundEnable = true
+CrystalizerEnable = true
+XBassEnable = true
+SVMEnable = true
+DialogPlusEnable = true
+
+[[Settings]]
+Type = 1
+
+[Settings.Surround]
+Enable = true
+Level = 0.58
+Mode = 0
+
+[Settings.Crystalizer]
+Enable = true
+Level = 0.23
+
+[Settings.Bass]
+Enable = true
+Level = 0.22
+XOver = 80
+SubWooferGain = false
+
+[Settings.SVM]
+Enable = true
+Level = 0.26
+Mode = 0
+PlusMode = 0
+
+[Settings.DialogPlus]
+Enable = true
+Level = 0.36
+Mode = 0
+
+[Settings.Scout]
+Enable = false
+SurroundEnable = false
+CrystalizerEnable = false
+XBassEnable = false
+SVMEnable = false
+DialogPlusEnable = false
+GraphicsEQEnable = false
+
+[Settings.SBXMaster]
+Enable = true
+SurroundEnable = true
+CrystalizerEnable = true
+XBassEnable = true
+SVMEnable = true
+DialogPlusEnable = true
